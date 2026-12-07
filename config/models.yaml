@@ -1,0 +1,40 @@
+# Model catalog: provider:model strings only, with no vendor lock-in in code.
+# Costs are approximate USD per 1M tokens for event estimation (not billing).
+
+providers:
+  anthropic:
+    models:
+      claude-haiku-4-5:
+        id: anthropic:claude-haiku-4-5
+        input_per_1m: 1.0
+        output_per_1m: 5.0
+      claude-sonnet-4-6:
+        id: anthropic:claude-sonnet-4-6
+        input_per_1m: 3.0
+        output_per_1m: 15.0
+      claude-opus-4-6:
+        id: anthropic:claude-opus-4-6
+        input_per_1m: 15.0
+        output_per_1m: 75.0
+  openai:
+    models:
+      gpt-5-mini:
+        id: openai:gpt-5-mini
+        input_per_1m: 0.25
+        output_per_1m: 2.0
+      gpt-5.5:
+        id: openai:gpt-5.5
+        input_per_1m: 2.5
+        output_per_1m: 10.0
+  google_genai:
+    models:
+      gemini-3.5-flash:
+        id: google_genai:gemini-3.5-flash
+        input_per_1m: 0.15
+        output_per_1m: 0.6
+  ollama:
+    models:
+      llama3.2:
+        id: ollama:llama3.2
+        input_per_1m: 0.0
+        output_per_1m: 0.0

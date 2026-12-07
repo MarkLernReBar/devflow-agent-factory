@@ -1,0 +1,26 @@
+schema_version: 1
+name: sample_pack
+description: Minimal portable factory pack template for repository agent governance.
+lifecycle_stages:
+  - intake
+  - contract
+  - sign-off
+  - implement
+  - verify
+  - done
+runtimes:
+  - cursor
+  - claude
+  - codex
+  - opencode
+flow:
+  wip_limit: 1
+paths:
+  surfaces: surfaces.yaml
+  overlays: overlays.yaml
+  evals: evals.yaml
+  dashboard: dashboard.yaml
+  contract: .factory/contract.yaml
+  state: .factory/state.yaml
+  registry: .factory/registry.json
+  artifacts: .factory/artifacts

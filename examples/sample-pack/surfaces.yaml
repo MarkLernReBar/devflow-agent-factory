@@ -1,0 +1,37 @@
+schema_version: 1
+principles:
+  - Every change declares its owned surface before review.
+  - A surface may only ship changes to its owned paths plus explicitly allowed imports.
+surfaces:
+  app_core:
+    owner: app-core-agent
+    description: Application core logic and public APIs.
+    owns:
+      - src/**
+    may_import_from:
+      - docs
+    never_touch:
+      - .factory/**
+  docs:
+    owner: docs-agent
+    description: Project documentation and onboarding guides.
+    owns:
+      - docs/**
+      - README.md
+    may_import_from: []
+    never_touch:
+      - src/**
+  harness:
+    owner: harness-agent
+    description: Factory pack sources and generated registry/state.
+    owns:
+      - pack.yaml
+      - surfaces.yaml
+      - overlays.yaml
+      - evals.yaml
+      - dashboard.yaml
+      - .factory/**
+    may_import_from:
+      - docs
+    never_touch:
+      - src/**

@@ -1,0 +1,36 @@
+# Routing policy: maps each task tier to a primary provider:model and fallbacks.
+
+default_tier: medium
+
+tiers:
+  nano:
+    primary: openai:gpt-5-mini
+    fallbacks:
+      - google_genai:gemini-3.5-flash
+      - anthropic:claude-haiku-4-5
+  small:
+    primary: anthropic:claude-haiku-4-5
+    fallbacks:
+      - openai:gpt-5-mini
+      - google_genai:gemini-3.5-flash
+  medium:
+    primary: anthropic:claude-sonnet-4-6
+    fallbacks:
+      - openai:gpt-5.5
+      - google_genai:gemini-3.5-flash
+  large:
+    primary: anthropic:claude-opus-4-6
+    fallbacks:
+      - openai:gpt-5.5
+      - anthropic:claude-sonnet-4-6
+
+# Named roles for subagents resolved through the same tier table.
+subagent_tiers:
+  coordinator: medium
+  implementer: large
+  formatter: nano
+  reviewer: medium
+
+classifier:
+  mode: rules  # rules | rules_with_hook
+  # When mode is rules_with_hook, an optional callable may override the tier.

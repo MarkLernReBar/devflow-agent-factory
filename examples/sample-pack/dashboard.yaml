@@ -1,0 +1,9 @@
+schema_version: 1
+description: Sample factory dashboard defining the priority queue and verification gates.
+overall_target: Ship a reviewable slice through the portable factory lifecycle.
+priority_queue: []
+verification_gates:
+  - id: surface-boundary
+    required: true
+  - id: surface-signoffs
+    required: true

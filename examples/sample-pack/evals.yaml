@@ -1,0 +1,11 @@
+schema_version: 1
+surfaces:
+  app_core:
+    commands:
+      - pytest -q tests/
+  docs:
+    commands:
+      - python3 -m py_compile examples/demo.py
+  harness:
+    commands:
+      - devflow-factory project --check
