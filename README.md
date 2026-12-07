@@ -198,13 +198,15 @@ MIT License. Copyright (c) 2026 Mark Lerner. See [`LICENSE`](LICENSE).
 <!-- PORTFOLIO_STACK_START -->
 ## Part of the Proof-Carrying Agents stack
 
-Every repository in this portfolio enforces one mechanical proof boundary for production AI agents under [`MarkLernReBar`](https://github.com/MarkLernReBar).
+This repository belongs to **Layer 5. Agentic software governance and CI security** in Mark Lerner's open-source [Proof-Carrying Agents portfolio](https://github.com/MarkLernReBar). Every repository replaces prompt guesswork with a mechanical check you can verify offline.
 
-| Layer | Repositories |
+| Repository | Mechanical guarantee |
 | --- | --- |
-| Perception and grounded decisions | [decision-spec](https://github.com/MarkLernReBar/decision-spec), [evidence-web](https://github.com/MarkLernReBar/evidence-web), [mail-oracle](https://github.com/MarkLernReBar/mail-oracle), [measured-osint-skills](https://github.com/MarkLernReBar/measured-osint-skills), [mobile-intel-waterfall](https://github.com/MarkLernReBar/mobile-intel-waterfall) |
-| Zero-secret tools, streams, and outbox | [mcp-grant-proxy](https://github.com/MarkLernReBar/mcp-grant-proxy), [agui-replay-ledger](https://github.com/MarkLernReBar/agui-replay-ledger), [django-tenant-outbox](https://github.com/MarkLernReBar/django-tenant-outbox) |
-| Anti-overfit evals and optimization | [agent-behavior-eval](https://github.com/MarkLernReBar/agent-behavior-eval), [antigravity-plugin-hillclimb](https://github.com/MarkLernReBar/antigravity-plugin-hillclimb) |
-| Agentic software governance | [arch-check](https://github.com/MarkLernReBar/arch-check), **devflow-agent-factory** |
-| Agent fleet operations and economics | [deepfleet](https://github.com/MarkLernReBar/deepfleet), [bb-change-gate](https://github.com/MarkLernReBar/bb-change-gate), [survive-cap](https://github.com/MarkLernReBar/survive-cap) |
+| [phactory](https://github.com/MarkLernReBar/phactory) | Git-native agent ownership policy compiler, HTML simulation, and SHA-256 review packets |
+| [arch-check](https://github.com/MarkLernReBar/arch-check) | Executable AST tier boundaries, claim-verified YAML docs, and silent-exception baselines |
+| [proof-closure-pin](https://github.com/MarkLernReBar/proof-closure-pin) | Stdlib AST import-closure test caching and adversarial PR eval-tamper pinning |
+| [pg-rls-shield](https://github.com/MarkLernReBar/pg-rls-shield) | Pre-cutover PostgreSQL RLS SQL tripwire, AST Celery census, and multi-DB routing gates |
+| **devflow-agent-factory** (this repo) | Multi-IDE agent pack projector (Cursor, Claude, Codex, OpenCode) and YAML model router |
+
+Explore all 6 layers and the complete architecture map on the [MarkLernReBar profile](https://github.com/MarkLernReBar).
 <!-- PORTFOLIO_STACK_END -->
